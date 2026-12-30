@@ -1,4 +1,5 @@
-# STEPPER MOTOR INTERFACING
+# Stepper-Motor
+
 
 ## AIM
 To write an assembly language program in 8086 to rotate the motor at different speeds.
@@ -70,13 +71,10 @@ L1:      DEC DX
 DATA:    DB 09H, 05H, 06H, 0AH ; Array of data
 ```
 ## OUTPUT OF THE PROGRAM:
+<img width="1536" height="1536" alt="image" src="https://github.com/user-attachments/assets/69b44e03-b303-4646-9fee-6e5a9c9fbd2d" />
 
-## Clock wise direction
-<img width="374" height="282" alt="WhatsApp Image 2026-11-03 at 9 52 34 AM" src="https://github.com/user-attachments/assets/06e58c23-8251-49ee-aa9b-e7f3732d1975" />
-
-## Anti-clock wise direction
-<img width="372" height="252" alt="WhatsApp Image 2026-11-03 at 9 52 24 AM" src="https://github.com/user-attachments/assets/52dae7fc-8a5a-423e-acd9-c6e07bd0cfeb" />
-
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/9d427e0b-8876-4c69-b7b4-457fdbea277f" />
+<img width="858" height="839" alt="image" src="https://github.com/user-attachments/assets/7f65a09a-6151-4bbd-9669-671630dc61c9" />
 
 ## RESULT
 
